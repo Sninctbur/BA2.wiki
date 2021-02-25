@@ -1,0 +1,15 @@
+The gas mask is currently the best (and the only) defense against the Bio-Virus. Reverse engineered from salvaged Combine technology, it allows the wearer to navigate through the most heavily contaminated areas without getting infected, for as long as filters can be provided.
+
+Wearing a gas mask provides important benefits:
+
+* It makes you immune to airborne contagion from Contaminant Barrels, Contaminant Clouds, Viral Samples, infected entities, and Air Waste.
+* If you get infected, it prevents you from spreading the Bio-Virus to nearby entities. #FlattenTheCurve
+* It looks badass.
+
+However, there are several problems with it too:
+
+* By default, the gas mask’s filter must be swapped out over time to remain functional. A clean filter will last for more than three minutes, but its lifespan will shorten while you’re exposed to contaminant gases. If the filter runs out, it can no longer protect you.
+* The poor clearance of the mask’s eye holes limits the wearer’s peripheral vision.
+* Your labored breathing is audible while you wear the mask, especially if you’ve been running or critically injured. The more damage you’ve taken, the less you can sprint without getting winded.
+
+In addition, the gas mask and spare filters can be dropped and exchanged between players freely. Metrocops and Combine soldiers have similar, integrated gas masks in their helmets.
