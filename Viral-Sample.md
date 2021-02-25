@@ -1,4 +1,4 @@
-You must think yourself clever to have slipped this piece of valuable medical data from under the nose of the world’s most high-profile biological institutes. Wherever you got it, you’d better be really, REALLY careful with it, because:
+You must think yourself clever to have slipped this piece of valuable medical data from under the nose of the world’s most high-profile biological institutes. Wherever you got it, you’d better be really, _REALLY_ careful with it, because:
 
 * The vial shatters on heavy impact or any damage, staining its surroundings with infected blood.
 * If the vial breaks directly against a player or NPC, they gain 18,000 Infection. Needless to say, they’re f██ked. A gas mask won’t save them from this.
