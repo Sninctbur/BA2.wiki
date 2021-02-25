@@ -1,0 +1,23 @@
+The Infected NPCs, aka “zombies”, are the steak and potatoes of Bio-Annihilation II. They can be spawned manually in one of several models, created automatically with a Spawner entity, or produced when a player or compatible NPC is slain by either one of them or the Bio-Virus.
+
+Extremely violent and perpetually hungry, they will chase down any traces of living flesh back to their graves, no matter the source (they even eat Xenians!).
+
+* Infected will automatically seek out living players and NPCs in a very large area around them. Upon finding one, they will break into pursuit.
+  * Stealth is useless. They can smell you.
+* Infected attack their targets by grappling and then biting them repeatedly.
+  * Grabbed NPCs are completely immobilized. Grabbed players can shuffle out of their grasp given enough effort.
+  * Each bite deals 7 to 9 damage, and adds 1 to 7 Infection to the victim.
+* If there is a prop, door, or window in the way of the infected, they will attempt to break it.
+  * They can breach standard doors, destroy breakable objects, and remove constraints and physgun freezing from props.
+* If an Infected kills their target, they will momentarily be raised into another Infected.
+* If there are no valid targets within range, infected will pace around aimlessly and endlessly chew on any bodies they find.
+* Neurological alteration makes infected forget how to swim. If they find themselves in water, they will quickly drown.
+
+Infected react in special ways to damage, depending on location and damage type:
+
+* Infected can be staggered for a short time by dealing half of their current health in damage, or by dealing blunt or sharp damage to them during a grab, such as with a melee weapon or a strong shove.
+* Headshots deal 4x damage to infected, making most weapons kill in one shot. If this overkills by a random value between 30 and 60 health, their head will comically explode.
+* Damage to the arms can break the arm. Each missing arm halves the damage they deal to objects and people. If both arms are broken, the infected cannot grab their targets or break objects.
+* Damage to the legs can break the leg. Legs are more difficult to break than arms, but breaking just one forces the infected to crawl. Crawling infected move extremely slowly, but their low profile may make them mistakable for dead.
+* Limb shots deal half as much damage to infected.
+* If an infected takes explosive damage, they have a chance to lose a random limb. The chance to lose a limb is dependent on their current health and how much damage the explosion deals.
