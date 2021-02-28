@@ -4,6 +4,7 @@ Extremely violent and perpetually hungry, they will chase down any traces of liv
 
 * Infected will automatically seek out living players and NPCs in a very large area around them. Upon finding one, they will break into pursuit.
   * Stealth is useless. They can smell you.
+  * They ignore machines such as manhacks, turrets, and rollermines, making them especially effective against Infected.
 * Infected attack their targets by grappling and then biting them repeatedly.
   * Grabbed NPCs are completely immobilized. Grabbed players can shuffle out of their grasp given enough effort.
   * Each bite deals 7 to 9 damage, and adds 1 to 7 Infection to the victim.
