@@ -2,7 +2,7 @@ This isn’t your typical flu outbreak – the Black Death has nothing on the de
 
 When a life is claimed by the Bio-Virus, it neurologically transforms the patient into one of the Infected, who will spread the disease even further if not dealt with quickly.
 
-* Many sources, such as Infected NPCs and Contaminant Barrels, can add an amount of Infection to players and NPCs.
+* Many sources, such as Infected NPCs and Contaminant Barrels, can add an amount of Infection to players and human NPCs. Aliens, robots, and most custom NPCs are immune.
 * The Bio-Virus’s damage ticks every 1.25 seconds. Each tick, every infected entity will take 1 to 4 damage and lose 1 Infection.
   * If the host entity doesn’t have a Gas Mask, all nearby entities without a Gas Mask will gain an amount of Infection equal to the host’s own Infection, divided by a random number between 4 and 8.
   * If a patient starts “crying,” they’re very likely to die of the Bio-Virus.
