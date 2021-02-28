@@ -1,4 +1,4 @@
-The gas mask is currently the best (and the only) defense against the Bio-Virus. Reverse engineered from salvaged Combine technology, it allows the wearer to navigate through the most heavily contaminated areas without getting infected, for as long as filters can be provided.
+The gas mask is currently the best (and the only) defense to be produced against the Bio-Virus. Reverse engineered from salvaged Combine technology, it allows the wearer to navigate through the most heavily contaminated areas without getting infected, for as long as filters can be provided.
 
 Wearing a gas mask provides important benefits:
 
