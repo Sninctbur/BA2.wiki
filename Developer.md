@@ -4,8 +4,6 @@ Want to make addons that play with Bio-Annihilation II? Here are some internals 
 ### Shared:
 `BA2_MODVERSION`: A string containing the current version and edition (Workshop/Git) of Bio-Annihilation II being run.
 
-`DMG_BIOVIRUS`: Currently unused.
-
 ### Server:
 `ent.BA2Infection`: Accesses an entity `ent`'s current infection quantity.
 
