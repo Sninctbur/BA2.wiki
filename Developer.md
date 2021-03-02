@@ -20,3 +20,22 @@ In order to use the below functions, you **MUST** add this line to the top of yo
 `BA2_InfectionManager()`: Returns the Infection Manager entity, and creates one if it doesn't exist. DamageInfo with the Infection Manager as the INFLICTOR will raise zombies if it kills.
 
 `BA2_RaiseZombie(Entity ent)`: Raises a zombie out of `ent`. `ent` can be anything with a model, but it is recommended to use an NPC, player, or ragdoll.
+
+## Zombie Struct
+If you manually create `nb_ba2_infected`, you can set these properties before you initialize it:
+
+`Color ColorOverride`: If set, the zombie will spawn with this color.
+
+`String/table InfBody`: The model the zombie will use. Can be a single model path or a table of model paths. If a table is used, the zombie will use a random entry in the table as its model. **Must be set manually.**
+
+`table InfBodyGroups`: The bodygroups the zombie will use. Bodygroups can be obtained from an existing entity with `ent:GetBodyGroups()`. If unset, all bodygroups will be randomized.
+
+`int InfSkin`: The skin number the zombie will use. If unset, a random skin will be used.
+
+`int InfVoice`: The voice the zombie will use:
+* 0: Male
+* 1: Female
+* 2: Combine
+* 3: Soldier
+
+If unset, the voice will be automatically set based on its model path.
