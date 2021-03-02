@@ -10,13 +10,13 @@ Want to make addons that play with Bio-Annihilation II? Here are some internals 
 ### Networked:
 **These variables must be retrieved with a corresponding function, such as `GetNWInt` for integers.**
 
-`int BA2GasmaskFilterPct`: The player's current gas mask filter percentage. Despite being a networked integer, it can be a decimal. Just don't question it.
+`int "BA2GasmaskFilterPct"`: The player's current gas mask filter percentage. Despite being a networked integer, it can be a decimal. Just don't question it.
 
-`int BA2GasmaskFilters`: The number of filters a player is currently carrying.
+`int "BA2GasmaskFilters"`: The number of filters a player is currently carrying.
 
-`bool BA2GasmaskOn`: Returns true if a player has a gas mask and is currently wearing it.
+`bool "BA2GasmaskOn"`: Returns true if a player has a gas mask and is currently wearing it.
 
-`bool BA2GasmaskOwned`: Returns true if a player has a gas mask on their person.
+`bool "BA2GasmaskOwned"`: Returns true if a player has a gas mask on their person.
 
 ## Functions
 In order to use the below functions, you **MUST** add this line to the top of your code:
