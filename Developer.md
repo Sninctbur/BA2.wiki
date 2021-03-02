@@ -14,9 +14,9 @@ Want to make addons that play with Bio-Annihilation II? Here are some internals 
 
 `int "BA2GasmaskFilters"`: The number of filters a player is currently carrying.
 
-`bool "BA2GasmaskOn"`: Returns true if a player has a gas mask and is currently wearing it.
+`bool "BA2GasmaskOn"`: Returns true if a player is currently wearing a gas mask.
 
-`bool "BA2GasmaskOwned"`: Returns true if a player has a gas mask on their person.
+`bool "BA2GasmaskOwned"`: Returns true if a player has a gas mask, whether they're wearing it or not.
 
 ## Functions
 In order to use the below functions, you **MUST** add this line to the top of your code:
