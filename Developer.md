@@ -10,7 +10,7 @@ Want to make addons that play with Bio-Annihilation II? Here are some internals 
 `ent.BA2Infection`: Accesses an entity `ent`'s current infection quantity.
 
 ### Networked:
-These variables must be retrieved from players with a corresponding function, such as `GetNWInt` for integers.
+**These variables must be retrieved from players with a corresponding function, such as `GetNWInt` for integers.**
 
 `int BA2GasmaskFilterPct`: The player's current gas mask filter percentage. Despite being a networked integer, it can be a decimal. Just don't question it.
 
