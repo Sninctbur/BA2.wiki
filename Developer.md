@@ -47,6 +47,6 @@ If you manually create `nb_ba2_infected`, you can set these properties before yo
 * 2: Combine
 * 3: Soldier
 
-`bool noRise`: If set to true, the zombie won't play its "getting up" animation when it spawns in.
-
 If unset, the voice will be automatically set based on its model path.
+
+`bool noRise`: If set to true, the zombie won't play its "getting up" animation when it spawns in.
