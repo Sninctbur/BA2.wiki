@@ -13,4 +13,4 @@ However, there are several problems with it too:
 * The poor clearance of the mask’s eye holes limits the wearer’s peripheral vision.
 * Your labored breathing is audible while you wear the mask, especially if you’ve been running or critically injured. The more damage you’ve taken, the less you can sprint without getting winded.
 
-In addition, the gas mask and spare filters can be dropped and exchanged between players freely. Metrocops and Combine soldiers have similar, integrated gas masks in their helmets.
+In addition, the gas mask and spare filters can be dropped and exchanged between players freely. Metropolice and Overwatch soldiers have similar, integrated gas masks in their helmets.
