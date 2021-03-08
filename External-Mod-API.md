@@ -2,7 +2,7 @@ Want to make addons that play with Bio-Annihilation II? Here are some internals 
 
 ## Variables
 ### Shared:
-`BA2_MODVERSION`: A string containing the current version and edition (Workshop/Git) of Bio-Annihilation II being run.
+`BA2_MODVERSION`: A string containing the current version of Bio-Annihilation II being run, excluding the edition (Hotfix 0A).
 
 `DMG_BIOVIRUS`: To be used with `CTakeDamageInfo:SetDamageCustom()`. If an entity is killed by damage with this custom damage type, they will become a zombie. An alternative way to raise zombies through damage if you don't want to change the inflictor. It's recommended to use the latter method when possible, because this might not work if the damage is too high. (Release Update 0+)
 
