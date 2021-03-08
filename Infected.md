@@ -13,6 +13,7 @@ Extremely violent and perpetually hungry, they will chase down any traces of liv
 * If an Infected kills their target, they will momentarily be raised into another Infected.
 * If there are no valid targets within range, infected will pace around aimlessly and endlessly chew on any bodies they find.
 * Neurological alteration makes infected forget how to swim. If they find themselves in water, they will quickly drown.
+* Infected with a Rebel Medic model have a configurable chance to drop health vials on death.
 
 Infected react in special ways to damage, depending on location and damage type:
 
