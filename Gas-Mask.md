@@ -14,3 +14,11 @@ However, there are several problems with it too:
 * Your labored breathing is audible while you wear the mask, especially if you’ve been running or critically injured. The more damage you’ve taken, the less you can sprint without getting winded.
 
 In addition, the gas mask and spare filters can be dropped and exchanged between players freely. Metropolice and Overwatch soldiers have similar, integrated gas masks in their helmets.
+
+Gas masks operate through chat commands. Say these in text chat to activate them:
+
+* !gasmask: Don or doff your gas mask.
+* !dgasmask: Drop your gas mask.
+* !ufilter: Replace your gas mask filter. You must not be wearing your gas mask, and you must have at least one reserve filter.
+* !dfilter: Drop one of your filters.
+* !cfilter: Display how many filters you have, and the status of your gas mask's current filter if you have one.
