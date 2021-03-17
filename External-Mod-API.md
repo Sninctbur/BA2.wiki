@@ -37,7 +37,7 @@ If you manually create `nb_ba2_infected`, you can set these properties before yo
 
 `Color ColorOverride`: If set, the zombie will spawn with this color.
 
-`String/table InfBody`: The model the zombie will use. Can be a single model path or a table of model paths. If a table is used, the zombie will use a random entry in the table as its model. **Must be set manually.**
+`String/table InfBody`: The model the zombie will use. Can be a single model path or a table of model paths. If a table is used, the zombie will use a random entry in the table as its model. If set to "CUSTOM", the zombie will use a Custom Infected model. **Must be set manually.**
 
 `table InfBodyGroups`: The bodygroups the zombie will use. Bodygroups can be obtained from an existing entity with `ent:GetBodyGroups()`. If unset, all bodygroups will be randomized.
 
