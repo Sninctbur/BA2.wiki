@@ -1,4 +1,4 @@
-The Infected NPCs, aka “zombies”, are the steak and potatoes of Bio-Annihilation II. They can be spawned manually in one of several models, created automatically with a Spawner entity, or produced when a player or compatible NPC is slain by either one of them or the Bio-Virus.
+The Infected NPCs, aka “zombies”, are the main course of Bio-Annihilation II. They can be spawned manually in one of several models, created automatically with a Spawner entity, or produced when a player or compatible NPC is slain by either one of them or the Bio-Virus.
 
 Extremely violent and perpetually hungry, they will chase down any traces of living flesh back to their graves, no matter the source (they even eat synths!).
 
