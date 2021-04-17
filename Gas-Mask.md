@@ -22,3 +22,5 @@ Gas masks operate through chat commands. Say these in text chat to activate them
 * !ufilter: Replace your gas mask filter. You must not be wearing your gas mask, and you must have at least one reserve filter.
 * !dfilter: Drop one of your filters.
 * !cfilter: Display how many filters you have, and the status of your gas mask's current filter if you have one.
+
+If a player tries to pick up a gas mask when they already have one, it will be picked up like a physics prop.
