@@ -26,11 +26,13 @@ In order to use the below functions, you **MUST** add this line to the top of yo
 `include("ba2/methods.lua")`
 
 ### Server:
-`BA2_AddInfection(Entity ent,int amnt)`: Adds `amnt` infection to `ent`. `amnt` must be positive.
+`nil BA2_AddInfection(Entity ent,int amnt)`: Adds `amnt` infection to `ent`. `amnt` must be positive.
 
-`BA2_InfectionManager()`: Returns the Infection Manager entity, and creates one if it doesn't exist. DamageInfo with the Infection Manager as the INFLICTOR will raise zombies if it kills.
+`bool BA2_GetActiveMask(Entity ent)`: (Release 2) Returns true if `ent` is a player wearing a gas mask with a working filter, or if `ent` is an NPC with a gas mask. These NPCs include Gas Mask Citizens and all Combine NPCs. Returns false if none of these criteria are met.
 
-`BA2_RaiseZombie(Entity ent)`: Raises `ent` as a zombie, keeping its skin and bodygroups. `ent` can techincally be anything with a model, but it is designed to use an NPC, player, or ragdoll.
+`InfectionManager BA2_InfectionManager()`: Returns the Infection Manager entity, and creates one if it doesn't exist. DamageInfo with the Infection Manager as the INFLICTOR will raise zombies if it kills.
+
+`nil BA2_RaiseZombie(Entity ent)`: Raises `ent` as a zombie, keeping its skin and bodygroups. `ent` can techincally be anything with a model, but it is designed to use an NPC, player, or ragdoll.
 
 ## Zombie Struct
 If you manually create `nb_ba2_infected`, you can set these properties before you initialize it:
