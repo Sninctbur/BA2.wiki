@@ -1,15 +1,15 @@
 Want to make addons that play with Bio-Annihilation II? Here are some internals of BA2 that could help:
 
 ## Variables
-### Shared:
+### Shared
 `BA2_MODVERSION`: A string containing the current version of Bio-Annihilation II being run, excluding the edition (Hotfix 0A).
 
 `DMG_BIOVIRUS`: To be used with `CTakeDamageInfo:SetDamageCustom()`. If an entity is killed by damage with this custom damage type, they will become a zombie. An alternative way to raise zombies through damage if you don't want to change the inflictor. It's recommended to use the latter method when possible, because this might not work if the damage is too high. (Release Update 0+)
 
-### Server:
+### Server
 `ent.BA2Infection`: Accesses an entity `ent`'s current infection quantity.
 
-### Networked:
+### Networked
 **These variables must be retrieved with a corresponding function, such as `GetNWInt` for integers.**
 
 `int "BA2GasmaskFilterPct"`: The player's current gas mask filter percentage. Despite being a networked integer, it can be a decimal. Just don't question it.
@@ -25,7 +25,7 @@ In order to use the below functions, you **MUST** add this line to the top of yo
 
 `include("ba2/methods.lua")`
 
-### Server:
+### Server
 `nil BA2_AddInfection(Entity ent,int amnt)`: Adds `amnt` infection to `ent`. `amnt` must be positive.
 
 `bool BA2_GetActiveMask(Entity ent)`: (Release 2) Returns true if `ent` is a player wearing a gas mask with a working filter, or if `ent` is an NPC with a gas mask. These NPCs include Gas Mask Citizens and all Combine NPCs. Returns false if none of these criteria are met.
