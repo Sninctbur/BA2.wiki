@@ -14,11 +14,12 @@ Extremely violent and perpetually hungry, they will chase down any traces of liv
 * If there are no valid targets within range, infected will pace around aimlessly and endlessly chew on any bodies they find.
 * Neurological alteration makes infected forget how to swim. If they find themselves in water, they will quickly drown.
 * Infected with a Rebel Medic model have a configurable chance to drop health vials on death.
+* Infected with a Combine Soldier, Combine Elite, or otherwise defined Custom model have bullet-resistant armor, which slows them down by 10%, but decreases damage received from trace attacks by 25%.
 
 Infected react in special ways to damage, depending on location and damage type:
 
 * Infected can be staggered for a short time by dealing half of their current health in damage, or by dealing blunt or sharp damage to them during a grab, such as with a melee weapon or a strong shove.
-* Headshots deal 4x damage to infected, making most weapons kill in one shot. If this overkills by a random value between 30 and 60 health, their head will comically explode.
+* Headshots deal 3x damage to infected, making most weapons kill in one shot. If this overkills by a random value between 30 and 60 health, their head will comically explode.
 * Damage to the arms can break the arm. Each missing arm halves the damage they deal to objects and people. If both arms are broken, the infected cannot grab their targets or break objects.
 * Damage to the legs can break the leg. Legs are more difficult to break than arms, but breaking just one forces the infected to crawl. Crawling infected move extremely slowly, but their low profile may make them mistakable for dead.
 * Limb shots deal half as much damage to infected.
