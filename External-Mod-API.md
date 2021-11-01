@@ -30,7 +30,7 @@ In order to use the below functions, you **MUST** add this line to the top of yo
 
 `bool BA2_GetActiveMask(Entity ent)`: (Release 2) Returns true if `ent` is a player wearing a gas mask with a working filter, or if `ent` is an NPC with a gas mask. These NPCs include Gas Mask Citizens and all Combine NPCs. Returns false if none of these criteria are met.
 
-`ba2_infection_manager BA2_InfectionManager()`: Returns the Infection Manager entity, and creates one if it doesn't exist. The Infection Manager serves as a source for infection damage. DamageInfo with the Infection Manager as the INFLICTOR will raise zombies if it kills.
+`Entity (ba2_infection_manager) BA2_InfectionManager()`: Returns the Infection Manager entity, and creates one if it doesn't exist. The Infection Manager serves as a source for infection damage. DamageInfo with the Infection Manager as the INFLICTOR will raise zombies if it kills.
 
 `nil BA2_RaiseZombie(Entity ent)`: Raises `ent` as a zombie, keeping its skin and bodygroups. `ent` can techincally be anything with a model, but it is designed to use an NPC, player, or ragdoll.
 
