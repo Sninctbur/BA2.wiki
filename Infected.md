@@ -5,6 +5,7 @@ Extremely violent and perpetually hungry, they will chase down any traces of liv
 * Infected will automatically seek out living players and NPCs in a very large area around them. Upon finding one, they will break into pursuit.
   * Stealth is useless. They can smell you.
   * They ignore machines such as manhacks, turrets, and rollermines, making them especially effective against Infected.
+  * If a closer target gets near the infected while it is in pursuit, it has a chance to switch to the closer target.
 * Infected attack their targets by grappling and then biting them repeatedly.
   * Grabbed NPCs are completely immobilized. Grabbed players can shuffle out of their grasp given enough effort.
   * Each bite deals 7 to 9 damage, and adds 1 to 7 Infection to the victim.
@@ -14,7 +15,7 @@ Extremely violent and perpetually hungry, they will chase down any traces of liv
 * If there are no valid targets within range, infected will pace around aimlessly and endlessly chew on any bodies they find.
 * Neurological alteration makes infected forget how to swim. If they find themselves in water, they will quickly drown.
 * Infected with a Rebel Medic model have a configurable chance to drop health vials on death.
-* Infected with a Combine Soldier, Combine Elite, or otherwise defined Custom model have bullet-resistant armor, which slows them down by 10%, but decreases damage received from trace attacks by 25%.
+* Infected with a Combine Soldier, Combine Elite, or otherwise defined Custom Armored model have bullet-resistant armor, which slows them down by 10%, but decreases damage received from trace attacks by 25%.
 
 Infected react in special ways to damage, depending on location and damage type:
 
