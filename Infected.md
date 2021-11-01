@@ -15,7 +15,7 @@ Extremely violent and perpetually hungry, they will chase down any traces of liv
 * If there are no valid targets within range, infected will pace around aimlessly and endlessly chew on any bodies they find.
 * Neurological alteration makes infected forget how to swim. If they find themselves in water, they will quickly drown.
 * Infected with a Rebel Medic model have a configurable chance to drop health vials on death.
-* Infected with a Combine Soldier, Combine Elite, or otherwise defined Custom Armored model have bullet-resistant armor, which slows them down by 10%, but decreases damage received from trace attacks by 25%.
+* Infected with a Combine Soldier, Combine Elite, or otherwise defined Custom Armored model have bullet-resistant armor, which slows them down by 10%, but decreases damage received from trace attacks (e.g. bullets) by 25%. A visual burst of sparks indicates when damage has been reduced.
 
 Infected react in special ways to damage, depending on location and damage type:
 
