@@ -1,5 +1,12 @@
 Want to make addons that play with Bio-Annihilation II? Here are some internals of BA2 that could help:
 
+## Hooks
+More hooks may be added on inquiry - feel free to ask!
+
+`BA2_OnZombieKilled(Entity zombie, CTakeDamageInfo dmginfo)`: Called when a BA2 Infected entity's OnKilled is called.
+* `zombie`: The Infected that was killed.
+* `dmginfo`: The DamageInfo object used to kill the zombie.
+
 ## Variables
 ### Shared
 `BA2_MODVERSION`: A string containing the current version of Bio-Annihilation II being run, excluding the edition (Hotfix 0A).
